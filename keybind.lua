@@ -1,10 +1,14 @@
 -- launch and focus applications with below shortkey
 hs.fnutils.each({
     { key = "`", app = "iTerm" },
+    { key = "a", app = "Apifox" },
     { key = "c", app = "Google Chrome" },
     { key = "d", app = "TickTick" },
     { key = "e", app = "Finder" },
-    { key = "f", app = "sagtjy516" },
+    { key = "f", app = "Lark" },
+    -- { key = "g", app = "ChatGPT" },
+    { key = "g", app = "Cindy" },
+    { key = "h", app = "Herdr" },
     { key = "i", app = "IntelliJ IDEA" },
     { key = "j", app = "Activity Monitor" },
     { key = "k", app = "KeePassXC" },
